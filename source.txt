@@ -1,0 +1,2 @@
+Hello! This is source.txt.
+Copied byte by byte with FileInputStream / FileOutputStream.

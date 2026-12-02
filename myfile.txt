@@ -1,0 +1,2 @@
+This is myfile.txt
+Try-with-resources closes the file automatically.
